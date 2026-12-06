@@ -1,6 +1,6 @@
 {
-  "name": "quietfolio",
-  "version": "0.1.0",
+  "name": "shiva-priya-ai-ml-portfolio",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -33,26 +33,15 @@
   "engines": {
     "node": ">=20.9"
   },
-  "description": "A minimal, fast, accessible and SEO-first developer portfolio template: Next.js, Tailwind CSS, projects, case studies and a blog.",
+  "description": "AI/ML Engineer portfolio showcasing machine learning, Generative AI, Agentic AI, professional experience and projects.",
   "license": "MIT",
-  "author": "Muhammed Swalahudheen C V",
-  "keywords": [
-    "portfolio",
-    "developer-portfolio",
-    "nextjs",
-    "tailwindcss",
-    "minimal",
-    "blog",
-    "seo",
-    "template",
-    "open-source"
-  ],
-  "homepage": "https://salahu01.github.io/quietfolio-template/",
+  "author": "Shiva Priya Pillalamarri",
+  "homepage": "https://github.com/shiva-priya123/shiva-priya-ai-ml-portfolio",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/salahu01/quietfolio-template.git"
+    "url": "git+https://github.com/shiva-priya123/shiva-priya-ai-ml-portfolio.git"
   },
   "bugs": {
-    "url": "https://github.com/salahu01/quietfolio-template/issues"
+    "url": "https://github.com/shiva-priya123/shiva-priya-ai-ml-portfolio/issues"
   }
 }
