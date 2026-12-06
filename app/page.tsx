@@ -1,8 +1,10 @@
+
 import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Projects from "@/components/Projects";
 import Experience from "@/components/Experience";
 import TechStack from "@/components/TechStack";
+import LearningRecognition from "@/components/LearningRecognition";
 import GitHubActivity from "@/components/GitHubActivity";
 import Contact from "@/components/Contact";
 import JsonLd from "@/components/JsonLd";
@@ -19,23 +21,40 @@ export default function Home() {
           "@graph": [
             websiteJsonLd(),
             personJsonLd(),
-            { "@type": "ProfilePage", "@id": `${SITE_URL}/#profilepage`, url: SITE_URL, name: profile.name, mainEntity: { "@id": PERSON_ID }, isPartOf: { "@id": `${SITE_URL}/#website` } },
-          ],
+            {
+              "@type": "ProfilePage",
+              "@id": `${SITE_URL}/#profilepage`,
+              url: SITE_URL,
+              name: profile.name,
+              mainEntity: { "@id": PERSON_ID },
+              isPartOf: { "@id": `${SITE_URL}/#website` }
+            }
+          ]
         }}
       />
+
       <main id="main" className="rail">
         <Hero />
         <div className="stripe" />
+
         <About />
         <div className="stripe" />
+
         <Projects />
         <div className="stripe" />
+
         <Experience />
         <div className="stripe" />
+
         <TechStack />
         <div className="stripe" />
+
+        <LearningRecognition />
+        <div className="stripe" />
+
         <GitHubActivity />
         <div className="stripe" />
+
         <Contact />
       </main>
     </>
